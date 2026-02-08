@@ -1,0 +1,1 @@
+As a student, I want AI to understand natural language math questions in the calculator, so that I can solve real-world problems without manually converting them into equations.
